@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/aa7f9c82-3a95-4cd3-9c4e-295df2bafef1" width="100%" alt="Aditya Singh, Full Stack Developer"/>
